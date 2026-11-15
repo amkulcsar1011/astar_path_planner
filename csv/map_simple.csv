@@ -1,0 +1,15 @@
+x,y,type
+15,15,bounds
+2,2,start
+12,12,goal
+4,9,obstacle
+5,9,obstacle
+6,9,obstacle
+7,2,obstacle
+7,3,obstacle
+7,4,obstacle
+7,5,obstacle
+7,6,obstacle
+7,7,obstacle
+7,8,obstacle
+7,9,obstacle
